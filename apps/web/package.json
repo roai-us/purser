@@ -13,12 +13,12 @@
     "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
-    "@fontsource/ibm-plex-mono": "^5.3.0",
-    "@fontsource/manrope": "^5.3.0",
-    "@tanstack/react-query": "^5.108.2",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/manrope": "^5.3.2",
+    "@tanstack/react-query": "^5.108.7",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router": "^8.5.2"
+    "react-router": "^8.5.3"
   },
   "devDependencies": {
     "@testing-library/dom": "^10.4.2",
